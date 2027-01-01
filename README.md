@@ -1,4 +1,5 @@
-###Friday Night Funkin For Casio CG-100
+### Friday Night Funkin For Casio CG-100
+
 Friday Night Funkin’ — CG100 Edition
 A fan-made port of Friday Night Funkin’ for the CASIO fx-CG100 and Graph Math+ graphing calculators, written in C using the CG100 SDK.
 
