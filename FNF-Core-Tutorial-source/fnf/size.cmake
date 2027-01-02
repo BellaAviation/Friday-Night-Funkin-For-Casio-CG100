@@ -1,0 +1,5 @@
+file(SIZE "${PACKAGE}" bytes)
+if(bytes GREATER_EQUAL 2000000)
+  message(FATAL_ERROR "FNF.g3a is ${bytes} bytes. It must be smaller than 2,000,000 bytes.")
+endif()
+message(STATUS "FNF.g3a passes the size check at ${bytes} bytes")
